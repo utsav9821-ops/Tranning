@@ -1,0 +1,13 @@
+.container{
+    border-width: 2px;
+    border-style: d;
+    /* border-color: aqua; */
+    /* border: 5px solid blue;
+    background-color: cyan; */
+    /* border-radius: 10px; */
+    /* border-left: 10px; */
+    /* border-right: 10px; */
+    border-bottom-left-radius: 50%;
+    border-right-color: blue;
+    ba
+}

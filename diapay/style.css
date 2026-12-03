@@ -1,0 +1,16 @@
+.co{
+    border: 1px solid black;
+    display:flex;
+   justify-content: center;
+    margin-left:auto;
+    align-items: center;
+    flex-direction: column;
+
+}
+.c{
+    border: 1px solid black;
+    width: 100px;
+    margin: 20px;
+    padding: 20px;
+    background-color: aqua;
+}

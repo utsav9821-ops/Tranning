@@ -1,0 +1,20 @@
+*{
+ background-image: url(images\ \(1\).jpg);
+ background-size: cover;
+}
+    #text1{
+    font-style: normal;
+    font-weight: lighter;
+}
+#text2{
+    font-style: italic;
+    text-align: center;
+}
+#text3{
+    font-style: oblique;
+    font-variant: unset;
+}
+#text4{
+    font: italic bolder 20px arial,sans-serif ;
+}
+

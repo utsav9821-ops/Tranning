@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fair Choices — inDrive</title>
+  <style>
+    :root {
+      --lime: #c0f11c;
+      --lime-hover: #b1e40b;
+      --dark: #141414;
+      --muted: #5c5c5c;
+      --cream: #fbf9f0;
+      --white: #ffffff;
+      --border: #eceae0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--dark);
+      background-color: var(--cream);
+      line-height: 1.4;
+    }
+
+    /* Hero Banner */
+    .hero {
+      position: relative;
+      min-height: 520px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 24px 48px 28px;
+      color: var(--white);
+      background:
+        linear-gradient(90deg, rgba(12, 16, 12, 0.72) 0%, rgba(12, 16, 12, 0.35) 55%, rgba(12, 16, 12, 0.25) 100%),
+        url("https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+      overflow: hidden;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      z-index: 2;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      color: var(--white);
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      display: inline-grid;
+      place-items: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      background: var(--lime);
+      color: var(--dark);
+      font-size: 16px;
+      font-weight: 900;
+    }
+
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .pill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(20, 20, 20, 0.55);
+      color: var(--white);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      backdrop-filter: blur(6px);
+    }
+
+    .hero-content {
+      max-width: 620px;
+      margin: 48px 0 24px;
+      z-index: 2;
+    }
+
+    .hero-title {
+      font-size: clamp(40px, 5.5vw, 68px);
+      font-weight: 800;
+      line-height: 1.04;
+      letter-spacing: -1.5px;
+    }
+
+    .highlight {
+      display: inline-block;
+      background: var(--lime);
+      color: var(--dark);
+      padding: 2px 10px 4px;
+      border-radius: 4px;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      margin-top: 24px;
+      padding: 13px 24px;
+      border-radius: 10px;
+      background: var(--lime);
+      color: var(--dark);
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background-color 0.2s ease;
+    }
+
+    .cta-btn:hover {
+      background: var(--lime-hover);
+    }
+
+    /* Bottom Hero Tabs & Badge */
+    .hero-footer {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      z-index: 2;
+    }
+
+    .hero-tabs {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(90px, 140px));
+      gap: 16px;
+      flex: 1;
+      max-width: 600px;
+    }
+
+    .tab {
+      padding-bottom: 10px;
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.72);
+      border-bottom: 2px solid rgba(255, 255, 255, 0.25);
+    }
+
+    .tab.active {
+      color: var(--white);
+      font-weight: 700;
+      border-bottom-color: var(--white);
+    }
+
+    .fairness-stamp {
+      text-align: right;
+      font-weight: 900;
+      font-size: 20px;
+      line-height: 0.95;
+      text-transform: uppercase;
+      letter-spacing: -0.5px;
+      color: var(--lime);
+      transform: rotate(-6deg);
+    }
+
+    /* Services Section Below */
+    .services-section {
+      padding: 64px 48px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: #f1efe4;
+      color: #4a4942;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(32px, 4vw, 48px);
+      font-weight: 800;
+      letter-spacing: -1px;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 24px;
+    }
+
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+    }
+
+    .service-card h3 {
+      font-size: 24px;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .service-card p {
+      color: var(--muted);
+      font-size: 15px;
+      margin-bottom: 20px;
+    }
+
+    .service-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .service-links a {
+      color: var(--dark);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .service-links a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        padding: 20px;
+      }
+
+      .hero-footer {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .services-section {
+        padding: 48px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <nav class="topbar">
+      <a href="#" class="brand">
+        <span class="brand-mark">iD</span>
+        <span>inDrive</span>
+      </a>
+      <div class="top-actions">
+        <button class="pill-btn" type="button">En</button>
+        <button class="pill-btn" type="button">Menu</button>
+      </div>
+    </nav>
+
+    <div class="hero-content">
+      <h1 class="hero-title">
+        <span class="highlight">Fair choices</span><br />
+        and chances<br />
+        for all
+      </h1>
+      <a href="#services" class="cta-btn">Find out how</a>
+    </div>
+
+    <div class="hero-footer">
+      <div class="hero-tabs">
+        <div class="tab">Ride</div>
+        <div class="tab">Delivery</div>
+        <div class="tab active">Challenge</div>
+        <div class="tab">Heroes</div>
+      </div>
+      <div class="fairness-stamp">
+        Feel the<br />Fairness
+      </div>
+    </div>
+  </header>
+
+  <main id="services" class="services-section">
+    <div class="section-header">
+      <span class="eyebrow">inDrive app</span>
+      <h2>One app, many services</h2>
+    </div>
+
+    <div class="cards-grid">
+      <article class="service-card">
+        <h3>City rides</h3>
+        <p>Forever good rides for a fair price</p>
+        <ul class="service-links">
+          <li><a href="#">For Passengers &rsaquo;</a></li>
+          <li><a href="#">For Drivers &rsaquo;</a></li>
+          <li><a href="#">For Fleet Owners &rsaquo;</a></li>
+        </ul>
+      </article>
+
+      <article class="service-card">
+        <h3>City to city</h3>
+        <p>Choose comfort at fair price all the way long</p>
+        <ul class="service-links">
+          <li><a href="#">For Passengers &rsaquo;</a></li>
+          <li><a href="#">For Drivers &rsaquo;</a></li>
+        </ul>
+      </article>
+    </div>
+  </main>
+</body>
+</html>

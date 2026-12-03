@@ -1,0 +1,44 @@
+body{
+    background-color: black;
+}
+.outercontaner{
+    border: 7px solid gold;
+    background-color:white;
+    margin: auto;
+    padding: 50px;
+    height: fit-content;
+    width: fit-content;
+        text-align: center;
+        margin-top: 50px;
+}
+#hii{
+    text-align: center;
+    font-weight: bolder;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: xx-large;
+}
+#hi{
+    text-align: center;
+    font-weight: bolder;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: xx-large;
+    color: goldenrod;
+}
+h2{
+    text-align: center;
+    font-family: 'georgia',serif;
+    font-weight: normal;
+}
+#but{
+       width: 250px;
+       height: 50px;
+       font-weight: bolder;
+       border: 3px solid black;
+       background-color: white;
+       cursor: pointer;
+       transition: 1s ;
+}
+#but:hover{
+    background-color: black;
+    color: white;
+}

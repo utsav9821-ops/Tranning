@@ -1,0 +1,146 @@
+/* .box{
+    border: 2px solid black;
+    height: 80px;
+    width: 150px;
+    margin: 10px;
+    text-align: center;
+    background-color: aqua;
+}
+.box1{
+    position: static;
+    top: 50px;
+    left: 50px;
+}
+.box2{
+    position: relative;
+    top: 40px;
+    left: 30px;
+} */
+/* .parent{
+    border: 1px solid red;
+    width: 400px;
+    height: 250px;
+    background-color: lightblue;
+    padding: 10px;
+    position: relative;
+ }
+  .child{
+    border: 1px solid red;
+    width: 120px;
+    position: absolute;
+    height: 80px;  
+    background-color: orange;
+    top: 140px;
+    right: 20px;
+    left: 200px;
+  } */
+/* body{
+    margin: 0;
+}
+.navbar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: aqua;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+.content{
+    padding: 20px 30px;
+} */
+/* body{
+    margin: 0;
+}
+.content{
+    padding: 20px;
+}
+.navbar{
+    position: sticky;
+    top: 0;
+    background-color: aqua;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+.space{
+    height: 50px;
+} */
+body {
+    margin: 0;
+}
+html{
+   scroll-behavior: smooth;
+  scroll-padding-top: 30px;
+}
+
+.navbar {
+    border: 1px solid black;
+    display: flex;
+    justify-content: space-around;
+    background-color: blue;
+    align-items: center;
+    color: white;
+    position: fixed;
+    width: 100%;
+    top: 0;
+      z-index: 100;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+  
+}
+
+.link {
+    display: flex;
+    gap: 20px;
+}
+
+.Position {
+    padding: 80px 30px;
+}
+
+.static {
+    padding: 10px;
+    background-color: aqua;
+}
+
+.relative {
+    padding: 10px;
+    background-color: orange;
+}
+
+.absolute {
+    background-color: aqua;
+    border: 1px solid black;
+    width: 400px;
+    height: 250px;
+    position: relative;
+}
+
+.child {
+    border: 1px solid red;
+    width: 120px;
+    position: absolute;
+    height: 40px;
+    background-color: orange;
+    top: 30px;
+    right: 0;
+    text-align: center;
+}
+.sticky{
+    color: white;
+    background-color: purple;
+    padding: 10px;
+    position: sticky;
+    top: 0;
+    margin: 0;
+    z-index: 1001;
+    top: 80px;
+}
+.space{
+    height: 4000px;
+}

@@ -1,0 +1,39 @@
+body{
+    margin: 0;
+   background-color: black;
+   font-weight: bold;
+   font-family: cursive;
+}
+.navbar{
+    border: 1px solid rgb(236, 236, 236);
+    justify-content: space-around;
+    display: flex;
+    background-color: rgb(153, 206, 247);
+    padding: 20px;
+    align-items: baseline;
+
+}
+.link{
+    margin-left: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 30px;
+    font-size: 30px;
+}
+a{
+  text-decoration: none;
+  color: black;
+  transition: 1s ease-in;
+}
+a:hover{
+    color: #5b34e8;
+    transform: translateY(-5px);
+    transition: 1s;
+}
+.Utsav{
+    font-size: 30px;
+}
+.Utsav:hover{
+    cursor: pointer;
+}

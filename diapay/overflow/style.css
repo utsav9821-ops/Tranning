@@ -1,0 +1,100 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: aliceblue;
+}
+html{
+    scroll-behavior: smooth;
+    scroll-padding: 200px;
+}
+.top{
+    background-color: black;
+    color: aliceblue;
+    top: 0;
+    align-content: center;
+    text-align: center;
+    position: fixed;
+    z-index: 100;
+    width: 100%;
+}
+.top p{
+    font-size: large;
+    padding: 0;
+}
+.top h1{
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+.navbar{
+    border: 1px solid black;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    background-color: rgb(59, 58, 58);
+    position: fixed;
+    z-index: 99;
+    width: 100%;
+    top: 115px;
+}
+.link{
+    display: flex;
+    gap: 60px;
+}
+a{
+    text-decoration: none;
+    font-size: larger;
+    font-weight: bold;
+    font-family: sans-serif;
+    color: whitesmoke;
+}
+section{
+    margin: 40px;
+    padding: 10px;
+    background-color: rgb(255, 255, 255);
+}
+.visible{
+    margin-top: 200px;
+}
+.box1{
+    border: 3px solid blue;
+    width: 300px;
+    height: 100px;
+    overflow: visible;
+    background-color: aqua;
+}
+.box1{
+    border: 3px solid blue;
+    width: 300px;
+    height: 100px;
+    overflow: visible;
+    background-color: aqua;
+}
+.box2{
+    border: 3px solid blue;
+    width: 300px;
+    height: 100px;
+    overflow: hidden;
+    background-color: aqua;
+}
+.box3{
+    border: 3px solid blue;
+    width: 300px;
+    height: 100px;
+    overflow: scroll;
+    background-color: aqua;
+}
+.box4{
+    border: 3px solid blue;
+    width: 300px;
+    height: 100px;
+    overflow: auto;
+    background-color: aqua;
+}
+.box5{
+    border: 3px solid blue;
+    width: 300px;
+    height: 100px;
+    overflow: clip;
+    background-color: aqua;
+}

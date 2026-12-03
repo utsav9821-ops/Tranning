@@ -1,0 +1,430 @@
+* {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: transparent;
+    color: white;
+    z-index: 2;
+}
+
+.logo {
+    display: flex;
+    gap: 20px;
+    border: 1px solid black;
+    cursor: pointer;
+    align-items: center;
+}
+
+.logo h1 {
+    font-size: 50px;
+
+}
+
+.right_corner {
+    display: flex;
+    font-size: 40px;
+    gap: 30px;
+    color: black;
+    cursor: pointer;
+}
+
+.en {
+    /* background-color: white; */
+    border-radius: 100px;
+    overflow: hidden;
+    width: 40px;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    border: 1px solid black;
+    height: 60px;
+    background-color: white;
+    border-radius: 40px;
+    width: 175px;
+}
+
+.menu p {
+    top: 30;
+}
+
+.sec1 {
+    margin: 0;
+    background-image: url(image/ride.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: 1px solid black;
+    position: relative;
+    height: 100vh;
+    overflow: auto;
+
+}
+
+
+.child1 {
+    position: absolute;
+    top: 200px;
+    left: 20px;
+
+}
+
+.child2 {
+    position: absolute;
+    top: 120px;
+    left: 40px;
+    font-size: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.child3 {
+    position: absolute;
+    color: white;
+    top: 240px;
+    left: 20px;
+    font-size: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.child4 {
+    position: absolute;
+    background-color: #C1F11D;
+    padding: 30px;
+    border-radius: 50px;
+    color: rgb(11, 10, 10);
+    top: 550px;
+    left: 20px;
+    font-size: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.child5 {
+    right: 0;
+    top: 1090px;
+    position: absolute;
+}
+
+.list {
+    display: flex;
+    gap: 200px;
+    position: absolute;
+    top: 1200px;
+    left: 50px;
+
+}
+
+.list a {
+    color: white;
+    font-size: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-decoration: none;
+    opacity: 0.5;
+    transition: 0.5s;
+}
+
+.list a:hover {
+    opacity: 1000;
+    transition: 0.5s;
+    text-decoration: underline;
+}
+
+
+/* Section 2 */
+
+.sec2 {
+    height: 110vh;
+    background-color: #FFFEE9;
+    position: relative;
+}
+
+.s2_1 {
+    font-size: 20px;
+    display: flex;
+    width: fit-content;
+    height: fit-content;
+    position: absolute;
+    top: 200px;
+    left: 1200px;
+    align-items: center;
+    background-color: #F4F3D8;
+    text-align: center;
+    border-radius: 50px;
+    padding: 5px 20px;
+}
+
+.s2_2 {
+    font-size: 40px;
+    position: absolute;
+    top: 250px;
+    left: 880px;
+}
+
+.card {
+    padding: 40px;
+    width: 32%;
+    background-color: #FFFFFF;
+    display: flex;
+    align-content: baseline;
+    gap: 40px;
+    top: 450px;
+    left: 330px;
+    position: absolute;
+    border-radius: 18px;
+    box-shadow: 0px 5px 40px #d0d0d0;
+}
+
+.card h1 {
+    font-size: 60px;
+
+    margin-bottom: 0;
+    margin-top: 0;
+}
+
+.card p {
+    color: #a7a4a4;
+
+    font-size: 26px;
+}
+
+.card .link {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 12px;
+
+}
+
+.card .link a {
+    font-size: 40px;
+    color: black;
+    text-decoration: none;
+}
+
+.card .link a:hover {
+    text-decoration: underline;
+}
+
+/* card2 */
+
+.card2 {
+    padding: 40px;
+    width: 32%;
+    background-color: #FFFFFF;
+    display: flex;
+    align-content: baseline;
+    gap: 40px;
+    top: 450px;
+    left: 1240px;
+    position: absolute;
+    border-radius: 18px;
+    box-shadow: 0px 5px 40px #d0d0d0;
+}
+
+.card2 h1 {
+    font-size: 60px;
+
+    margin-bottom: 0;
+    margin-top: 0;
+}
+
+.card2 p {
+    color: #a7a4a4;
+    font-size: 26px;
+}
+
+.card2 .link {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 103px;
+
+}
+
+.photo {
+    margin-top: 30px;
+}
+
+.card2 .link a {
+    font-size: 40px;
+    color: black;
+    text-decoration: none;
+}
+
+.card2 .link a:hover {
+    text-decoration: underline;
+}
+
+
+
+/* card3 */
+
+
+.card3 {
+    padding: 40px;
+    width: 32%;
+    background-color: #FFFFFF;
+    display: flex;
+    align-content: baseline;
+    gap: 40px;
+    top: 940px;
+    left: 780px;
+    position: absolute;
+    border-radius: 18px;
+    box-shadow: 0px 5px 40px #d0d0d0;
+}
+
+.card3 h1 {
+    font-size: 60px;
+
+    margin-bottom: 0;
+    margin-top: 0;
+}
+
+.card3 p {
+    color: #a7a4a4;
+
+    font-size: 26px;
+}
+
+.card3 .link {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 12px;
+
+}
+
+.card3 .link a {
+    font-size: 40px;
+    color: black;
+    text-decoration: none;
+}
+
+.card3 .link a:hover {
+    text-decoration: underline;
+}
+
+.sec3 {
+    height: 120vh;
+    background-color: #FFFEE9;
+    position: relative;
+}
+
+.s3_1 {
+    font-size: 20px;
+    display: flex;
+    width: fit-content;
+    height: fit-content;
+    position: absolute;
+    top: 200px;
+    left: 1200px;
+    align-items: center;
+    background-color: #F4F3D8;
+    text-align: center;
+    border-radius: 50px;
+    padding: 4px 50px;
+}
+
+.s3_2 {
+    font-size: 40px;
+    position: absolute;
+    top: 280px;
+    left: 835px;
+
+}
+
+.s3_card {
+    padding: 40px;
+    width: 70%;
+    background-color: #C1F11D;
+    display: flex;
+    align-content: baseline;
+    gap: 60px;
+    top: 540px;
+    left: 280px;
+    position: absolute;
+    border-radius: 18px;
+    box-shadow: 0px 5px 40px #d0d0d0;
+}
+
+.s3_card h1 {
+    font-size: 80px;
+    margin-bottom: 0;
+    margin-top: 0;
+}
+
+.s3_card p {
+    font-size: 36px;
+}
+
+.s3_card button {
+    margin-top: 450px;
+    height: 100px;
+    width: 290px;
+    font-size: 40px;
+    background-color: black;
+    color: white;
+    border-radius: 40px;
+    border: none;
+    cursor: pointer;
+}
+
+.s3_card .photo {
+    background-image: url(image/s3cardbg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.sec4 {
+    height: 100vh;
+    background-color: #FFFEE9;
+    position: relative;
+}
+
+.s4_1 {
+    font-size: 60px;
+    position: absolute;
+    top: 0;
+    left: 735px;
+}
+
+.s4_card {
+    width: 20%;
+    height: 30%;
+    background-color: #FFFFFF;
+    align-content: baseline;
+    gap: 40px;
+    top: 450px;
+    left: 330px;
+    overflow: hidden;
+    position: absolute;
+    border-radius: 18px;
+    box-shadow: 0px 5px 40px #d0d0d0;
+}
+
+.s4_card img {
+    overflow: hidden;
+    width: 560px;
+    position: absolute;
+    left: -30px;
+    transition: 0.5s;
+    border: 1px solid #000;
+
+}
+
+.s4_card img:hover {
+    width: 590px;
+    transform: 0.5s;
+}
+.s4_card .s4_2{
+    margin-top: 350px;
+    font-size: 30px;
+}

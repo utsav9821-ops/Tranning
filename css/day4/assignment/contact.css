@@ -1,0 +1,50 @@
+*{
+    font-family: sans-serif;
+}#box1{
+    border: 5px solid black;
+    background-color: rgb(15, 15, 21);
+    padding: 10px;
+    border-bottom-color: blue;
+    text-align: center;
+}
+.icon{
+    color: white;
+    text-decoration: none;
+    font-weight: bolder;
+    font-family: sans-serif;
+}
+h1{
+    font-family: sans-serif;
+    text-align: center;
+}
+#box2{
+    border: 3px solid blue;
+}
+#but1{
+    background-color: rgb(67, 199, 67);
+    color: white;
+    font-weight: bold;
+    font-style: italic;
+}
+#but1:hover{
+    background-color: darkgreen;
+    color: wheat;
+}
+#box3{
+    border: 3px solid darkred;
+}
+#link{
+    color: blue;
+    font-weight: bold;
+}
+#box4{
+     border: 5px solid black;
+    background-color: rgb(15, 15, 21);
+    border-top-color: blue;
+    text-align: center ;
+    padding: 5px;
+    
+}
+#text{
+    color: white;
+}

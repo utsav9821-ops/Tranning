@@ -1,0 +1,84 @@
+*{
+    background-color: rgb(203, 231, 255);
+    font-family: sans-serif;
+}
+
+    #box{
+    padding: 20px;
+    margin: 0;
+    background-color: blue;
+    height: fit-content;
+    width: 100%;
+}
+#dep{
+    color: yellow;
+    background-color: blue;
+}
+#info{
+    color: green;
+    background-color: blue;
+}
+#tec{
+    color: orange;
+    background-color: blue;
+}
+#Nepathya{
+    background-color: blue;
+    color: pink;
+    font-weight: bolder;
+      font-size: 150%;
+}
+
+#Collage{
+    background-color: blue;
+    color: red;
+    font-weight: bolder;
+    font-size: 150%;
+}
+#box2{
+    align-content:center ;
+    padding: 20px;
+    background-color: white;
+}
+#box3{
+        background-color: white ;
+         padding: 20px;
+}
+#vission{
+    background-color: white;
+    color: green;
+}
+#box4{
+        background-color: white ;
+         padding: 20px;
+}
+#box5{
+    align-content: center ;
+    pad: 20px;
+    background-color: white;
+}
+#sbox5{
+    border: 1px solid rgb(168, 172, 174);
+    background-color: white;
+}
+#sbox5_1{
+    border: 1px solid rgb(168, 172, 174);
+    background-color: white;
+}
+#box6{
+    padding: 20px ;
+    background-color: white;
+    padding: 20;
+}
+#but1{
+    border: 1px solid black;
+    background-color: green;
+    color: white;
+    height: 30px;
+    width: 100px;
+    border-radius: 20%;
+}
+#but1:hover{
+    background-color: darkgreen;
+    color: black;
+}
