@@ -1,0 +1,18 @@
+     h1{
+            background-color: brown;
+            color: #f70000;
+            font-size: 50px;
+            font-family: sans-serif;
+        }
+        p{
+            font-family:sans-serif;
+        }
+
+        a{
+            font-family: sans-serif;
+            font-size: 50px;
+            text-decoration: none;
+            color:green;
+            opacity:0.1 ;
+            visibility: hidden;
+        }

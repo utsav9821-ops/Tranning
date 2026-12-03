@@ -1,0 +1,22 @@
+ *{
+ 
+ }
+ .container{
+     border: 5px solid black;
+    /* padding: 10px 100px 100px 40px;  */
+    /* padding-top: 100px;
+    padding-bottom: 100px;
+    padding-left: 39px;
+    padding-right: 20px ; */
+    /* margin: 100px 50px 30px 20px; */
+    height: 500px;
+    width: 300px;
+    margin:100px  auto;
+
+} 
+h1{
+    margin: 0px;
+}
+button{
+
+}
